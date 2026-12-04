@@ -1,0 +1,2 @@
+-- mirage-kit — minimal Lua helper module
+-- Author: @cobal7loop
